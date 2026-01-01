@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BTKTCK/BTKTCK.GUI.csproj" Id="d393f9df-f290-41c9-813e-ecfa25ca5f5a" />
+  <Project Path="BUS/BUS.csproj" Id="2c3c88c7-65e0-47be-8b5e-3860a5c348a9" />
+  <Project Path="DAL/DAL.csproj" Id="e41b9dd4-e9e9-48e4-9c0e-a5491cdcc186" />
+</Solution>
